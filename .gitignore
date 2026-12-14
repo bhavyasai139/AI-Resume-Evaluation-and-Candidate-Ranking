@@ -1,0 +1,13 @@
+# Never commit private data or derived model artifacts
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+database/*.db
+data/uploads/
+data/recruiter_labels*.csv
+models/*.joblib
+models/*.json
+.streamlit/secrets.toml
+.env
